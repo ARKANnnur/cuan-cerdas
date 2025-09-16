@@ -1,0 +1,67 @@
+@import 'tailwindcss';
+
+@layer base {
+  :root {
+    --font-headline: 'Heavitas', sans-serif;
+    --font-body: 'Lato', sans-serif;
+  }
+}
+
+@theme {
+  /* Primary: hijau lembut */
+  --color-primary-100: #2e7d32;
+  --color-primary-200: #649f67;
+
+  /* Secondary: kuning cerah pastel */
+  --color-secondary-100: #f6d365; /* warm yellow */
+  --color-secondary-200: #f9e79f; /* lighter yellow */
+
+  /* Accent: merah muda pastel */
+  --color-accent-100: #f28b82; /* soft coral pink */
+  --color-accent-200: #f7b7a3; /* peachy pink */
+
+  /* Neutral Dark & Light */
+  --color-dark-100: #1f1f1f;   /* hampir hitam, buat teks */
+  --color-dark-200: #4f4f4f;   /* abu netral */
+
+  --color-light-100: #ffffff;  /* putih */
+  --color-light-200: #fdf6f0;  /* cream putih */
+  --color-light-300: #f0e5d8;  /* beige pastel */
+}
+
+/* @theme {
+  --color-primary-100: #2e7d32;
+  --color-primary-200: #649f67;
+  --color-dark-100: #1a1a1a;
+  --color-light-100: #ffffff;
+  --color-light-200: #f0d0d0;
+} */
+
+@layer utilities {
+  .font-headline {
+    font-family: var(--font-headline);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+}
+
+.title-shadow {
+  text-shadow: 0.5rem 0.5rem 0px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-shadow {
+  box-shadow: 0px 0px 10px 4px rgba(0, 0, 0, 0.2);
+  -webkit-box-shadow: 0px 0px 10px 4px rgba(0, 0, 0, 0.2);
+  -moz-box-shadow: 0px 0px 10px 4px rgba(0, 0, 0, 0.2);
+}
+.box-shadow-left {
+  box-shadow: -12px 12px 0px -2px rgba(0, 0, 0, 0.2);
+  -webkit-box-shadow: -12px 12px 0px -2px rgba(0, 0, 0, 0.2);
+  -moz-box-shadow: -12px 12px 0px -2px rgba(0, 0, 0, 0.2);
+}
+.box-shadow-right {
+  box-shadow: 12px 12px 0px -2px rgba(0, 0, 0, 0.2);
+  -webkit-box-shadow: 12px 12px 0px -2px rgba(0, 0, 0, 0.2);
+  -moz-box-shadow: 12px 12px 0px -2px rgba(0, 0, 0, 0.2);
+}
